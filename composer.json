@@ -1,0 +1,26 @@
+{
+    "name": "rakoitde/fromarray",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Rakoitde\\FromArray\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ralf Kornberger",
+            "email": "37985317+rakoitde@users.noreply.github.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require-dev": {
+        "phpunit/phpunit": "^12",
+        "friendsofphp/php-cs-fixer": "dev-master"
+    }
+}
